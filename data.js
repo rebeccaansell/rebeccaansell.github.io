@@ -210,7 +210,7 @@ const PUBLICATIONS = [
     where: "Paris, France",
     title: "Provenance and Perceived Humanness in Social Media Political Discourse",
     abstract: "Is this post written by a human? As social media content can be human-written, AI-assisted, or entirely AI-generated, determining its source from text alone becomes more difficult. Given the increasing prevalence of AI content, perhaps a new relevant question is: <em>How human does a post seem?</em> Using human judgments of political content surrounding the 2024 U.S. presidential debate across four social media platforms, we investigate how well perceived humanness can be modeled and which linguistic characteristics are associated with perceptions of humanness. We also examine source classification (provenance) as a complementary approach to studying this content. We find that lightweight models can predict perceived humanness using limited labeled data. Across platforms, posts with higher predicted humanness tend to be easier to read, use shorter words, and express more negative sentiment. Together, these findings show that perceived humanness can be predicted efficiently and reveal both shared and platform-specific patterns in how human-written social-media content appears to readers.",
-    authors: "Ansell, R., Singh, L., Ventura, T., Bode, L.", links: { paper: "https://openreview.net/attachment?id=Noc5ThJYu7&name=pdf" } },
+    authors: "Ansell, R., Singh, L., Ventura, T., Bode, L.", links: { paper: "https://openreview.net/attachment?id=Noc5ThJYu7&name=pdf", poster: "files/NeurIPS2026_Humanness_Poster.pdf" } },
   { year: 2026, type: "workshop", venue: "IJCAI-ECAI 2026 · Logical & Symbolic Reasoning of LLMs Workshop",
     where: "Bremen, Germany",
     title: "Clueing up LLMs with Tool-Augmented Deductive Reasoning",
@@ -259,6 +259,7 @@ const NEWS = [
 const TALKS = [
   { date: "Dec 2026", event: "NeurIPS 2026 · AI & the Self Workshop", format: "Poster",
     title: "Provenance and Perceived Humanness in Social Media Political Discourse", where: "Paris, France", upcoming: true,
+    files: [["Poster", "files/NeurIPS2026_Humanness_Poster.pdf"]],
     link: "https://openreview.net/attachment?id=Noc5ThJYu7&name=pdf" },
   { date: "Jul 2026", event: "DeLTA 2026", format: "Talk",
     title: "When Alignment Feels Artificial: Evaluating Preference-Based Fine-Tuning for Perceived Humanness", where: "Porto, Portugal",
