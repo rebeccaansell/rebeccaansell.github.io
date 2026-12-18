@@ -263,7 +263,7 @@ const NEWS = [
 // bullets: optional [{ text, files }] sub-items listed under the title
 const TALKS = [
   { date: "Dec 2026", event: "NeurIPS 2026 · AI & the Self Workshop", format: "Poster",
-    title: "Provenance and Perceived Humanness in Social Media Political Discourse", where: "Paris, France", upcoming: true,
+    title: "Provenance and Perceived Humanness in Social Media Political Discourse", where: "Paris, France",
     files: [["Poster", "files/NeurIPS2026_Humanness_Poster.pdf"]],
     link: "https://openreview.net/attachment?id=Noc5ThJYu7&name=pdf" },
   { date: "Jul 2026", event: "DeLTA 2026", format: "Talk",
